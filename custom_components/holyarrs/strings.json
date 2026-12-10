@@ -1,0 +1,7 @@
+{
+  "config": {
+    "step": {"user": {"title": "HolyArrs", "data": {"url": "URL (e.g. https://holyarrs.example.com)", "api_key": "API key"}}},
+    "error": {"cannot_connect": "Failed to connect", "invalid_auth": "Invalid API key"},
+    "abort": {"already_configured": "Already configured"}
+  }
+}
