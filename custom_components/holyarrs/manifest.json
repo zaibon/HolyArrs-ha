@@ -1,10 +1,11 @@
 {
   "domain": "holyarrs",
   "name": "HolyArrs",
-  "codeowners": [],
+  "codeowners": ["@zaibon"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://holyarrs.zaibon.be",
+  "documentation": "https://github.com/zaibon/HolyArrs-ha",
+  "issue_tracker": "https://github.com/zaibon/HolyArrs-ha/issues",
   "iot_class": "local_polling",
   "requirements": [],
   "version": "0.1.0"
